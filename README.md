@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="DarkFlamerOwner — Full-Stack Developer from India"/>
+<img src="./assets/banner.svg" width="100%" alt="DarkFlamer — Full-Stack Developer from India"/>
 
 <a href="https://github.com/DarkFlamerDev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=FF6B35&center=true&vCenter=true&width=760&lines=%3E+Initializing+DarkFlamerOwner...;Hi+%F0%9F%91%8B+I'm+Henry%2C+aka+DarkFlamerOwner+%F0%9F%94%A5;Full-Stack+Developer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Building+QR+Restaurant+Systems+%F0%9F%8D%BD%EF%B8%8F;Crafting+Luxury+Digital+Wedding+Invitations+%F0%9F%92%8D;Python+%2B+JavaScript+%2B+React+%E2%9A%A1;PRINT(%22DECODERS%22)" alt="Terminal typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=FF6B35&center=true&vCenter=true&width=760&lines=%3E+Initializing+DarkFlamer...;Hi+%F0%9F%91%8B+I'm+Henry%2C+aka+DarkFlamer+%F0%9F%94%A5;Full-Stack+Developer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Building+QR+Restaurant+Systems+%F0%9F%8D%BD%EF%B8%8F;Crafting+Luxury+Digital+Wedding+Invitations+%F0%9F%92%8D;Python+%2B+JavaScript+%2B+React+%E2%9A%A1;PRINT(%22DECODERS%22)" alt="Terminal typing intro"/>
 </a>
 
 <br/>
@@ -40,10 +40,10 @@ full-stack products
 ## 🔥 About Me
 
 ```python
-class DarkFlamerOwner:
+class DarkFlamer:
     def __init__(self):
         self.name = "Henry"
-        self.alias = "DarkFlamerOwner"
+        self.alias = "DarkFlamer"
         self.from_ = "India 🇮🇳"
         self.stack = ["Python", "JavaScript", "TypeScript", "React", "HTML", "CSS"]
         self.building = [
@@ -186,6 +186,6 @@ It keeps the flame burning and the next build coming. 🔥
 
 ### 💬 *"Code. Create. Set it on fire. 🔥"*
 
-<img src="./assets/footer.svg" width="100%" alt="DarkFlamerOwner footer"/>
+<img src="./assets/footer.svg" width="100%" alt="DarkFlamer footer"/>
 
 </div>

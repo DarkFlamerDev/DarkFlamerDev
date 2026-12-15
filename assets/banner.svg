@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="DarkFlamerOwner - Full-Stack Developer from India">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="DarkFlamer - Full-Stack Developer from India">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#05070D"/><stop offset="0.45" stop-color="#0D1117"/>
@@ -76,7 +76,7 @@
     <path d="M600 48 C606 58 612 62 612 71 a12 11 0 1 1 -24 0 C588 62 595 57 600 48 Z" fill="#FFF3D6"/>
   </g>
 
-  <text x="600" y="172" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="78" font-weight="800" letter-spacing="2" fill="url(#title)" filter="url(#neon)">DarkFlamerOwner</text>
+  <text x="600" y="172" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="2" fill="url(#title)" filter="url(#neon)">DarkFlamer</text>
   <text x="600" y="216" text-anchor="middle" font-family="'Courier New',monospace" font-size="24" font-weight="700" letter-spacing="8" fill="#22D3EE">FULL-STACK DEVELOPER // INDIA</text>
   <text x="600" y="244" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" letter-spacing="2" fill="#C9D1D9">Building systems that feel alive — QR platforms · luxury invitations · automation</text>
 

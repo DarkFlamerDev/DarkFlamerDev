@@ -93,22 +93,6 @@ class DarkFlamerOwner:
       <img src="https://img.shields.io/github/forks/DarkFlamerDev/pro-poll-system?style=flat-square&color=58A6FF&label=forks" alt="Forks"/>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎁 <a href="https://github.com/DarkFlamerDev/gift-for-her">gift-for-her</a></h3>
-      <p>Animated gift web page with a personal touch.</p>
-      <img src="https://img.shields.io/badge/FOCUS-CREATIVE%20WEB-FF6B9D?style=flat-square" alt="Focus"/><br/>
-      <img src="https://img.shields.io/github/stars/DarkFlamerDev/gift-for-her?style=flat-square&color=FFB020&label=stars" alt="Stars"/>
-      <img src="https://img.shields.io/github/forks/DarkFlamerDev/gift-for-her?style=flat-square&color=58A6FF&label=forks" alt="Forks"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎁 <a href="https://github.com/DarkFlamerDev/gift-for-shin-hari">gift-for-shin-hari</a></h3>
-      <p>Personalised gift web page experience.</p>
-      <img src="https://img.shields.io/badge/FOCUS-CREATIVE%20WEB-FF6B9D?style=flat-square" alt="Focus"/><br/>
-      <img src="https://img.shields.io/github/stars/DarkFlamerDev/gift-for-shin-hari?style=flat-square&color=FFB020&label=stars" alt="Stars"/>
-      <img src="https://img.shields.io/github/forks/DarkFlamerDev/gift-for-shin-hari?style=flat-square&color=58A6FF&label=forks" alt="Forks"/>
-    </td>
-  </tr>
 </table>
 
 ---

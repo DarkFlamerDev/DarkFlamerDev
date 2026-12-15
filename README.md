@@ -65,14 +65,14 @@ class DarkFlamer:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🍽️ The Happy Restaurant</h3>
+      <h3>🍽️ <a href="https://github.com/DarkFlamerDev/the-happy-restaurant">The Happy Restaurant</a></h3>
       <img src="./assets/project-restaurant.svg" width="100%" alt="The Happy Restaurant preview"/>
       <p>Production-style QR table dining: scan → menu → order → live tracking → GST bill &amp; pay. KDS, live floor plan, cashier billing, owner dashboard, reward stamps &amp; leaderboard.</p>
       <img src="https://img.shields.io/badge/FOCUS-QR%20DINING%20%7C%20POS-FF6B35?style=flat-square" alt="Focus"/>
       <img src="https://img.shields.io/badge/TESTS-77%2F77%20PASSING-3DFF88?style=flat-square&logo=githubactions&logoColor=black" alt="Tests"/>
     </td>
     <td width="50%" valign="top">
-      <h3>💍 <a href="https://my-digital-wedding-card.vercel.app">Digital Wedding Card</a></h3>
+      <h3>💍 <a href="https://github.com/DarkFlamerDev/digital-wedding-card">Digital Wedding Card</a></h3>
       <img src="./assets/project-wedding.svg" width="100%" alt="Digital Wedding Card preview"/>
       <p>Luxury Hindi wedding invitation platform: animated envelope, scratch date reveal, rituals, gallery, countdown, RSVP &amp; wishes with a real database + admin panel.</p>
       <img src="https://img.shields.io/badge/FOCUS-LUXURY%20INVITATIONS-FF3D5A?style=flat-square" alt="Focus"/>
@@ -93,6 +93,20 @@ class DarkFlamer:
       <img src="https://img.shields.io/badge/FOCUS-WEB%20APP-8B5CF6?style=flat-square" alt="Focus"/><br/>
       <img src="https://img.shields.io/github/stars/DarkFlamerDev/pro-poll-system?style=flat-square&color=FFB020&label=stars" alt="Stars"/>
       <img src="https://img.shields.io/github/forks/DarkFlamerDev/pro-poll-system?style=flat-square&color=58A6FF&label=forks" alt="Forks"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/DarkFlamerDev/sip-calculator">SIP Calculator</a></h3>
+      <p>Futuristic single-file SIP calculator with annual step-up, live growth chart and lightning effects. <a href="https://darkflamerdev.github.io/sip-calculator/">Try it live</a>.</p>
+      <img src="https://img.shields.io/badge/FOCUS-FINANCE%20%7C%20JAVASCRIPT-22D3EE?style=flat-square" alt="Focus"/>
+      <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="MIT License"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 <a href="https://darkflamerdev.github.io">Portfolio Website</a></h3>
+      <p>My futuristic portfolio — projects, tech stack and live demos in one place.</p>
+      <img src="https://img.shields.io/badge/FOCUS-PORTFOLIO-FF6B35?style=flat-square" alt="Focus"/>
+      <img src="https://img.shields.io/badge/STATUS-LIVE-3DFF88?style=flat-square&logo=githubpages&logoColor=black" alt="Live"/>
     </td>
   </tr>
 </table>
@@ -167,6 +181,18 @@ class DarkFlamer:
 
 </div>
 
+## 👾 Pac-Man Contribution Graph
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DarkFlamerDev/DarkFlamerDev/output/pacman-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DarkFlamerDev/DarkFlamerDev/output/pacman-contribution-graph.svg"/>
+  <img alt="Pac-Man eating my contributions" src="https://raw.githubusercontent.com/DarkFlamerDev/DarkFlamerDev/output/pacman-contribution-graph-dark.svg"/>
+</picture>
+
+</div>
+
 ---
 
 ## ⚡ Recent Activity
@@ -181,6 +207,7 @@ class DarkFlamer:
 <div align="center">
 
 <a href="https://github.com/DarkFlamerDev"><img src="https://img.shields.io/badge/GitHub-DarkFlamerDev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://darkflamerdev.github.io"><img src="https://img.shields.io/badge/Portfolio-darkflamerdev.github.io-FF6B35?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://my-digital-wedding-card.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Wedding%20Card-6b1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"/></a>
 <img src="https://img.shields.io/badge/Telegram-PRINT(%22DECODERS%22)-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram community"/>
 

@@ -30,7 +30,7 @@ full-stack products
   ⌐ RSVP + wishes saved to a real database, admin panel with PIN
   ⌐ live: my-digital-wedding-card.vercel.app
 ⌐ Telegram tools & automation
-  ⌐ checker bots, poll systems, PRINT("DECODERS") community
+  ⌐ poll systems, PRINT("DECODERS") community
 ⌐ Obsessed with interfaces that feel alive
   ⌐ animation, VFX-style UI, scrolling effects, 3D scenes
 ```
@@ -81,14 +81,6 @@ class DarkFlamer:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/DarkFlamerDev/my-tg-checker">my-tg-checker</a></h3>
-      <p>Telegram checker tool built with Python.</p>
-      <a href="https://github.com/DarkFlamerDev/my-tg-checker"><img src="https://img.shields.io/badge/FOCUS-TELEGRAM%20%7C%20PYTHON-22D3EE?style=flat-square" alt="Focus"/></a><br/>
-      <a href="https://github.com/DarkFlamerDev/my-tg-checker/stargazers"><img src="https://img.shields.io/github/stars/DarkFlamerDev/my-tg-checker?style=flat-square&color=FFB020&label=stars" alt="Stars"/></a>
-      <a href="https://my-tg-checker.vercel.app"><img src="https://img.shields.io/badge/STATUS-LIVE%20ON%20VERCEL-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
-      <a href="https://github.com/DarkFlamerDev/my-tg-checker/forks"><img src="https://img.shields.io/github/forks/DarkFlamerDev/my-tg-checker?style=flat-square&color=58A6FF&label=forks" alt="Forks"/></a>
-    </td>
-    <td width="50%" valign="top">
       <h3>🗳️ <a href="https://github.com/DarkFlamerDev/pro-poll-system">pro-poll-system</a></h3>
       <p>Interactive poll system for the web, votes stored in a Turso database.</p>
       <a href="https://github.com/DarkFlamerDev/pro-poll-system"><img src="https://img.shields.io/badge/FOCUS-WEB%20APP-8B5CF6?style=flat-square" alt="Focus"/></a><br/>
@@ -96,14 +88,14 @@ class DarkFlamer:
       <a href="https://pro-poll-system.vercel.app"><img src="https://img.shields.io/badge/STATUS-LIVE%20ON%20VERCEL-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
       <a href="https://github.com/DarkFlamerDev/pro-poll-system/forks"><img src="https://img.shields.io/github/forks/DarkFlamerDev/pro-poll-system?style=flat-square&color=58A6FF&label=forks" alt="Forks"/></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/DarkFlamerDev/sip-calculator">SIP Calculator</a></h3>
       <p>Futuristic single-file SIP calculator with annual step-up, live growth chart and lightning effects. <a href="https://darkflamerdev.github.io/sip-calculator/">Try it live</a>.</p>
       <a href="https://github.com/DarkFlamerDev/sip-calculator"><img src="https://img.shields.io/badge/FOCUS-FINANCE%20%7C%20JAVASCRIPT-22D3EE?style=flat-square" alt="Focus"/></a>
       <a href="https://github.com/DarkFlamerDev/sip-calculator/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="MIT License"/></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://darkflamerdev.github.io">Portfolio Website</a></h3>
       <p>My futuristic portfolio — projects, tech stack and live demos in one place.</p>
@@ -122,7 +114,7 @@ class DarkFlamer:
 | **Production QR Restaurant** | Built **The Happy Restaurant** end-to-end — separate customer & restaurant interfaces, KDS, cashier GST billing, day-close reports, stock with auto-86, reward stamps & live leaderboard. Live at **v23 with 77/77 tests passing** |
 | **Wedding Invitation Platform** | Reusable multi-card platform — config editor, 9 themes, 26 event presets, real database RSVPs/wishes, host dashboard + CSV, guest links, QR sharing. [Live card](https://my-digital-wedding-card.vercel.app) on Vercel with persistent storage |
 | **Animation Craft** | 14 scrolling effects demoed, selected & applied lightly without heavy libraries; animated envelopes, scratch reveals, story timelines, 3D museum scenes |
-| **Telegram Automation** | Checker tools, poll systems and the `PRINT("DECODERS")` community |
+| **Telegram Automation** | Poll systems and the `PRINT("DECODERS")` community |
 | **Building in Public** | Every project shipped, tested on a real phone, bugs fixed in the open — no faked features, blocked items named honestly |
 
 ---

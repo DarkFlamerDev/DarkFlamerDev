@@ -66,11 +66,11 @@ class DarkFlamer:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🍽️ <a href="https://github.com/DarkFlamerDev/the-happy-restaurant">The Happy Restaurant</a></h3>
-      <a href="https://github.com/DarkFlamerDev/the-happy-restaurant"><img src="./assets/project-restaurant.svg" width="100%" alt="The Happy Restaurant preview"/></a>
+      <h3>🍽️ The Happy Restaurant 🔒</h3>
+      <img src="./assets/project-restaurant.svg" width="100%" alt="The Happy Restaurant preview"/>
       <p>Production-style QR table dining: scan → menu → order → live tracking → GST bill &amp; pay. KDS, live floor plan, cashier billing, owner dashboard, reward stamps &amp; leaderboard.</p>
-      <a href="https://github.com/DarkFlamerDev/the-happy-restaurant"><img src="https://img.shields.io/badge/FOCUS-QR%20DINING%20%7C%20POS-FF6B35?style=flat-square" alt="Focus"/></a>
-      <a href="https://github.com/DarkFlamerDev/the-happy-restaurant"><img src="https://img.shields.io/badge/TESTS-77%2F77%20PASSING-3DFF88?style=flat-square&logo=githubactions&logoColor=black" alt="Tests"/></a>
+      <img src="https://img.shields.io/badge/FOCUS-QR%20DINING%20%7C%20POS-FF6B35?style=flat-square" alt="Focus"/>
+      <img src="https://img.shields.io/badge/TESTS-77%2F77%20PASSING-3DFF88?style=flat-square&logo=githubactions&logoColor=black" alt="Tests"/>
     </td>
     <td width="50%" valign="top">
       <h3>💍 <a href="https://github.com/DarkFlamerDev/digital-wedding-card">Digital Wedding Card</a></h3>

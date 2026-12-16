@@ -31,6 +31,7 @@ full-stack products
   ⌐ live: my-digital-wedding-card.vercel.app
 ⌐ Telegram tools & automation
   ⌐ poll systems, PRINT("DECODERS") community
+⌐ Currently building: Turso-powered poll + restaurant v24 planning
 ⌐ Obsessed with interfaces that feel alive
   ⌐ animation, VFX-style UI, scrolling effects, 3D scenes
 ```
@@ -144,8 +145,8 @@ class DarkFlamer:
 
 <div align="center">
 
-<a href="https://github.com/DarkFlamerDev"><img height="170" src="https://github-readme-stats.vercel.app/api?username=DarkFlamerDev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF6B35&icon_color=FF6B35&text_color=FFFFFF&ring_color=FF6B35&custom_title=DarkFlamer%27s%20GitHub%20Stats" alt="GitHub stats"/></a>
-<a href="https://github.com/DarkFlamerDev?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkFlamerDev&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF6B35&text_color=FFFFFF" alt="Top languages"/></a>
+<a href="https://github.com/DarkFlamerDev"><img height="170" src="https://github-readme-stats.vercel.app/api?username=DarkFlamerDev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF6B35&icon_color=FF6B35&text_color=FFFFFF&ring_color=FF6B35&custom_title=DarkFlamer%27s%20GitHub%20Stats&cache_seconds=86400" alt="GitHub stats"/></a>
+<a href="https://github.com/DarkFlamerDev?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkFlamerDev&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF6B35&text_color=FFFFFF&cache_seconds=86400&langs_count=6" alt="Top languages"/></a>
 
 <br/>
 

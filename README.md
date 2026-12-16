@@ -85,13 +85,15 @@ class DarkFlamer:
       <p>Telegram checker tool built with Python.</p>
       <a href="https://github.com/DarkFlamerDev/my-tg-checker"><img src="https://img.shields.io/badge/FOCUS-TELEGRAM%20%7C%20PYTHON-22D3EE?style=flat-square" alt="Focus"/></a><br/>
       <a href="https://github.com/DarkFlamerDev/my-tg-checker/stargazers"><img src="https://img.shields.io/github/stars/DarkFlamerDev/my-tg-checker?style=flat-square&color=FFB020&label=stars" alt="Stars"/></a>
+      <a href="https://my-tg-checker.vercel.app"><img src="https://img.shields.io/badge/STATUS-LIVE%20ON%20VERCEL-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
       <a href="https://github.com/DarkFlamerDev/my-tg-checker/forks"><img src="https://img.shields.io/github/forks/DarkFlamerDev/my-tg-checker?style=flat-square&color=58A6FF&label=forks" alt="Forks"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>🗳️ <a href="https://github.com/DarkFlamerDev/pro-poll-system">pro-poll-system</a></h3>
-      <p>Interactive poll system for the web.</p>
+      <p>Interactive poll system for the web, votes stored in a Turso database.</p>
       <a href="https://github.com/DarkFlamerDev/pro-poll-system"><img src="https://img.shields.io/badge/FOCUS-WEB%20APP-8B5CF6?style=flat-square" alt="Focus"/></a><br/>
       <a href="https://github.com/DarkFlamerDev/pro-poll-system/stargazers"><img src="https://img.shields.io/github/stars/DarkFlamerDev/pro-poll-system?style=flat-square&color=FFB020&label=stars" alt="Stars"/></a>
+      <a href="https://pro-poll-system.vercel.app"><img src="https://img.shields.io/badge/STATUS-LIVE%20ON%20VERCEL-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
       <a href="https://github.com/DarkFlamerDev/pro-poll-system/forks"><img src="https://img.shields.io/github/forks/DarkFlamerDev/pro-poll-system?style=flat-square&color=58A6FF&label=forks" alt="Forks"/></a>
     </td>
   </tr>

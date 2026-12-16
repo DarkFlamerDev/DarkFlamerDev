@@ -193,6 +193,11 @@ class DarkFlamer:
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#1](https://github.com/DarkFlamerDev/pro-poll-system/pull/1) in [DarkFlamerDev/pro-poll-system](https://github.com/DarkFlamerDev/pro-poll-system)
+2. 💪 Opened PR [#1](https://github.com/DarkFlamerDev/DarkFlamerDev/pull/1) in [DarkFlamerDev/DarkFlamerDev](https://github.com/DarkFlamerDev/DarkFlamerDev)
+3. 🚀 Published release [v1.0.0 — First release](https://github.com/DarkFlamerDev/my-tg-checker/releases/tag/v1.0.0) in [DarkFlamerDev/my-tg-checker](https://github.com/DarkFlamerDev/my-tg-checker)
+4. 🎉 Merged PR [#1](https://github.com/DarkFlamerDev/DarkFlamerDev/pull/1) in [DarkFlamerDev/DarkFlamerDev](https://github.com/DarkFlamerDev/DarkFlamerDev)
+5. 🚀 Published release [v1.0.0 — First release](https://github.com/DarkFlamerDev/pro-poll-system/releases/tag/v1.0.0) in [DarkFlamerDev/pro-poll-system](https://github.com/DarkFlamerDev/pro-poll-system)
 <!--END_SECTION:activity-->
 
 ---

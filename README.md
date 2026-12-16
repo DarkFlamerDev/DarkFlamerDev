@@ -9,7 +9,7 @@
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=DarkFlamerDev&label=Profile%20Views&color=FF6B35&style=flat-square" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/DarkFlamerDev?label=Followers&style=flat-square&color=7F1D1D&logo=github&logoColor=white" alt="Followers"/>
+<a href="https://github.com/DarkFlamerDev?tab=followers"><img src="https://img.shields.io/github/followers/DarkFlamerDev?label=Followers&style=flat-square&color=7F1D1D&logo=github&logoColor=white" alt="Followers"/></a>
 <img src="https://img.shields.io/badge/FOCUS-FULL--STACK%20%7C%20AUTOMATION-FF6B35?style=flat-square&logo=rocket&logoColor=white" alt="Focus"/>
 <img src="https://img.shields.io/badge/STATUS-BUILDING%20IN%20PUBLIC-0D1117?style=flat-square&logo=githubactions&logoColor=22D3EE" alt="Status"/>
 
@@ -66,47 +66,47 @@ class DarkFlamer:
   <tr>
     <td width="50%" valign="top">
       <h3>🍽️ <a href="https://github.com/DarkFlamerDev/the-happy-restaurant">The Happy Restaurant</a></h3>
-      <img src="./assets/project-restaurant.svg" width="100%" alt="The Happy Restaurant preview"/>
+      <a href="https://github.com/DarkFlamerDev/the-happy-restaurant"><img src="./assets/project-restaurant.svg" width="100%" alt="The Happy Restaurant preview"/></a>
       <p>Production-style QR table dining: scan → menu → order → live tracking → GST bill &amp; pay. KDS, live floor plan, cashier billing, owner dashboard, reward stamps &amp; leaderboard.</p>
-      <img src="https://img.shields.io/badge/FOCUS-QR%20DINING%20%7C%20POS-FF6B35?style=flat-square" alt="Focus"/>
-      <img src="https://img.shields.io/badge/TESTS-77%2F77%20PASSING-3DFF88?style=flat-square&logo=githubactions&logoColor=black" alt="Tests"/>
+      <a href="https://github.com/DarkFlamerDev/the-happy-restaurant"><img src="https://img.shields.io/badge/FOCUS-QR%20DINING%20%7C%20POS-FF6B35?style=flat-square" alt="Focus"/></a>
+      <a href="https://github.com/DarkFlamerDev/the-happy-restaurant"><img src="https://img.shields.io/badge/TESTS-77%2F77%20PASSING-3DFF88?style=flat-square&logo=githubactions&logoColor=black" alt="Tests"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>💍 <a href="https://github.com/DarkFlamerDev/digital-wedding-card">Digital Wedding Card</a></h3>
-      <img src="./assets/project-wedding.svg" width="100%" alt="Digital Wedding Card preview"/>
+      <a href="https://github.com/DarkFlamerDev/digital-wedding-card"><img src="./assets/project-wedding.svg" width="100%" alt="Digital Wedding Card preview"/></a>
       <p>Luxury Hindi wedding invitation platform: animated envelope, scratch date reveal, rituals, gallery, countdown, RSVP &amp; wishes with a real database + admin panel.</p>
-      <img src="https://img.shields.io/badge/FOCUS-LUXURY%20INVITATIONS-FF3D5A?style=flat-square" alt="Focus"/>
-      <img src="https://img.shields.io/badge/STATUS-LIVE%20ON%20VERCEL-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live"/>
+      <a href="https://github.com/DarkFlamerDev/digital-wedding-card"><img src="https://img.shields.io/badge/FOCUS-LUXURY%20INVITATIONS-FF3D5A?style=flat-square" alt="Focus"/></a>
+      <a href="https://my-digital-wedding-card.vercel.app"><img src="https://img.shields.io/badge/STATUS-LIVE%20ON%20VERCEL-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/DarkFlamerDev/my-tg-checker">my-tg-checker</a></h3>
       <p>Telegram checker tool built with Python.</p>
-      <img src="https://img.shields.io/badge/FOCUS-TELEGRAM%20%7C%20PYTHON-22D3EE?style=flat-square" alt="Focus"/><br/>
-      <img src="https://img.shields.io/github/stars/DarkFlamerDev/my-tg-checker?style=flat-square&color=FFB020&label=stars" alt="Stars"/>
-      <img src="https://img.shields.io/github/forks/DarkFlamerDev/my-tg-checker?style=flat-square&color=58A6FF&label=forks" alt="Forks"/>
+      <a href="https://github.com/DarkFlamerDev/my-tg-checker"><img src="https://img.shields.io/badge/FOCUS-TELEGRAM%20%7C%20PYTHON-22D3EE?style=flat-square" alt="Focus"/></a><br/>
+      <a href="https://github.com/DarkFlamerDev/my-tg-checker/stargazers"><img src="https://img.shields.io/github/stars/DarkFlamerDev/my-tg-checker?style=flat-square&color=FFB020&label=stars" alt="Stars"/></a>
+      <a href="https://github.com/DarkFlamerDev/my-tg-checker/forks"><img src="https://img.shields.io/github/forks/DarkFlamerDev/my-tg-checker?style=flat-square&color=58A6FF&label=forks" alt="Forks"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>🗳️ <a href="https://github.com/DarkFlamerDev/pro-poll-system">pro-poll-system</a></h3>
       <p>Interactive poll system for the web.</p>
-      <img src="https://img.shields.io/badge/FOCUS-WEB%20APP-8B5CF6?style=flat-square" alt="Focus"/><br/>
-      <img src="https://img.shields.io/github/stars/DarkFlamerDev/pro-poll-system?style=flat-square&color=FFB020&label=stars" alt="Stars"/>
-      <img src="https://img.shields.io/github/forks/DarkFlamerDev/pro-poll-system?style=flat-square&color=58A6FF&label=forks" alt="Forks"/>
+      <a href="https://github.com/DarkFlamerDev/pro-poll-system"><img src="https://img.shields.io/badge/FOCUS-WEB%20APP-8B5CF6?style=flat-square" alt="Focus"/></a><br/>
+      <a href="https://github.com/DarkFlamerDev/pro-poll-system/stargazers"><img src="https://img.shields.io/github/stars/DarkFlamerDev/pro-poll-system?style=flat-square&color=FFB020&label=stars" alt="Stars"/></a>
+      <a href="https://github.com/DarkFlamerDev/pro-poll-system/forks"><img src="https://img.shields.io/github/forks/DarkFlamerDev/pro-poll-system?style=flat-square&color=58A6FF&label=forks" alt="Forks"/></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/DarkFlamerDev/sip-calculator">SIP Calculator</a></h3>
       <p>Futuristic single-file SIP calculator with annual step-up, live growth chart and lightning effects. <a href="https://darkflamerdev.github.io/sip-calculator/">Try it live</a>.</p>
-      <img src="https://img.shields.io/badge/FOCUS-FINANCE%20%7C%20JAVASCRIPT-22D3EE?style=flat-square" alt="Focus"/>
-      <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="MIT License"/>
+      <a href="https://github.com/DarkFlamerDev/sip-calculator"><img src="https://img.shields.io/badge/FOCUS-FINANCE%20%7C%20JAVASCRIPT-22D3EE?style=flat-square" alt="Focus"/></a>
+      <a href="https://github.com/DarkFlamerDev/sip-calculator/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="MIT License"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://darkflamerdev.github.io">Portfolio Website</a></h3>
       <p>My futuristic portfolio — projects, tech stack and live demos in one place.</p>
-      <img src="https://img.shields.io/badge/FOCUS-PORTFOLIO-FF6B35?style=flat-square" alt="Focus"/>
-      <img src="https://img.shields.io/badge/STATUS-LIVE-3DFF88?style=flat-square&logo=githubpages&logoColor=black" alt="Live"/>
+      <a href="https://darkflamerdev.github.io"><img src="https://img.shields.io/badge/FOCUS-PORTFOLIO-FF6B35?style=flat-square" alt="Focus"/></a>
+      <a href="https://darkflamerdev.github.io"><img src="https://img.shields.io/badge/STATUS-LIVE-3DFF88?style=flat-square&logo=githubpages&logoColor=black" alt="Live"/></a>
     </td>
   </tr>
 </table>
@@ -129,18 +129,18 @@ class DarkFlamer:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,tailwind,sqlite,git,github,vercel,vscode,linux&perline=7" alt="Tech stack icons"/>
+<a href="https://darkflamerdev.github.io"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,tailwind,sqlite,git,github,vercel,vscode,linux&perline=7" alt="Tech stack icons"/></a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/></a>
+<a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/></a>
+<a href="https://react.dev"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/></a>
+<a href="https://vercel.com"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/></a>
+<a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/></a>
 
 </div>
 
@@ -150,12 +150,12 @@ class DarkFlamer:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=DarkFlamerDev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF6B35&icon_color=FF6B35&text_color=FFFFFF&ring_color=FF6B35" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkFlamerDev&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF6B35&text_color=FFFFFF" alt="Top languages"/>
+<a href="https://github.com/DarkFlamerDev"><img height="170" src="https://github-readme-stats.vercel.app/api?username=DarkFlamerDev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF6B35&icon_color=FF6B35&text_color=FFFFFF&ring_color=FF6B35&custom_title=DarkFlamer%27s%20GitHub%20Stats" alt="GitHub stats"/></a>
+<a href="https://github.com/DarkFlamerDev?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkFlamerDev&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF6B35&text_color=FFFFFF" alt="Top languages"/></a>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=DarkFlamerDev&hide_border=true&background=0D1117&ring=FF6B35&fire=FF6B35&currStreakLabel=FF6B35&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak"/>
+<a href="https://github.com/DarkFlamerDev"><img src="https://streak-stats.demolab.com?user=DarkFlamerDev&hide_border=true&background=0D1117&ring=FF6B35&fire=FF6B35&currStreakLabel=FF6B35&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak"/></a>
 
 </div>
 

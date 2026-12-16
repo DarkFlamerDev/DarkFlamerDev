@@ -193,10 +193,10 @@ class DarkFlamer:
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/DarkFlamerDev/pro-poll-system/pull/1) in [DarkFlamerDev/pro-poll-system](https://github.com/DarkFlamerDev/pro-poll-system)
-2. 🎉 Merged PR [#1](https://github.com/DarkFlamerDev/pro-poll-system/pull/1) in [DarkFlamerDev/pro-poll-system](https://github.com/DarkFlamerDev/pro-poll-system)
-3. 💪 Opened PR [#1](https://github.com/DarkFlamerDev/DarkFlamerDev/pull/1) in [DarkFlamerDev/DarkFlamerDev](https://github.com/DarkFlamerDev/DarkFlamerDev)
-4. 🚀 Published release [v1.0.0 — First release](https://github.com/DarkFlamerDev/my-tg-checker/releases/tag/v1.0.0) in [DarkFlamerDev/my-tg-checker](https://github.com/DarkFlamerDev/my-tg-checker)
+1. ❗ Opened issue [#349](https://github.com/antigem/antigem/issues/349) in [antigem/antigem](https://github.com/antigem/antigem)
+2. ℹ️ Labeled issue [#349](https://github.com/antigem/antigem/issues/349) in [antigem/antigem](https://github.com/antigem/antigem)
+3. 💪 Opened PR [#1](https://github.com/DarkFlamerDev/pro-poll-system/pull/1) in [DarkFlamerDev/pro-poll-system](https://github.com/DarkFlamerDev/pro-poll-system)
+4. 🎉 Merged PR [#1](https://github.com/DarkFlamerDev/pro-poll-system/pull/1) in [DarkFlamerDev/pro-poll-system](https://github.com/DarkFlamerDev/pro-poll-system)
 <!--END_SECTION:activity-->
 
 ---

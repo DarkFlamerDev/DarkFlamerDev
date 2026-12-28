@@ -66,12 +66,22 @@ class DarkFlamer:
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/DarkFlamerDev/liqward">LiqWard</a></h3>
+      <a href="https://github.com/DarkFlamerDev/liqward"><img src="./assets/project-liqward.svg" width="100%" alt="LiqWard preview"/></a>
+      <p>Blend liquidation guardian on Stellar: health-factor monitoring, prefunded-reserve rescue &amp; Predictive Radar with live testnet proof. Submitted to Stellar Hacks: Full Orbit. <a href="https://liqward-rkwok777s-projects.vercel.app">Try it live</a>.</p>
+      <a href="https://github.com/DarkFlamerDev/liqward"><img src="https://img.shields.io/badge/FOCUS-DEFI%20%7C%20STELLAR-00C2A8?style=flat-square" alt="Focus"/></a>
+      <a href="https://liqward-rkwok777s-projects.vercel.app"><img src="https://img.shields.io/badge/STATUS-LIVE%20ON%20VERCEL-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
+      <img src="https://img.shields.io/badge/TESTS-44%2F44%20PASSING-3DFF88?style=flat-square&logo=githubactions&logoColor=black" alt="Tests"/>
+    </td>
+    <td width="50%" valign="top">
       <h3>🍽️ <a href="https://the-happy-restaurant.vercel.app">The Happy Restaurant</a> 🔒</h3>
       <img src="./assets/project-restaurant.svg" width="100%" alt="The Happy Restaurant preview"/>
       <p>Production-style QR table dining: scan → menu → order → live tracking → GST bill &amp; pay. KDS, live floor plan, cashier billing, owner dashboard, reward stamps &amp; leaderboard.</p>
       <img src="https://img.shields.io/badge/FOCUS-QR%20DINING%20%7C%20POS-FF6B35?style=flat-square" alt="Focus"/>
       <img src="https://img.shields.io/badge/TESTS-77%2F77%20PASSING-3DFF88?style=flat-square&logo=githubactions&logoColor=black" alt="Tests"/>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>💍 <a href="https://github.com/DarkFlamerDev/digital-wedding-card">Digital Wedding Card</a></h3>
       <a href="https://github.com/DarkFlamerDev/digital-wedding-card"><img src="./assets/project-wedding.svg" width="100%" alt="Digital Wedding Card preview"/></a>
@@ -79,8 +89,6 @@ class DarkFlamer:
       <a href="https://github.com/DarkFlamerDev/digital-wedding-card"><img src="https://img.shields.io/badge/FOCUS-LUXURY%20INVITATIONS-FF3D5A?style=flat-square" alt="Focus"/></a>
       <a href="https://my-digital-wedding-card.vercel.app"><img src="https://img.shields.io/badge/STATUS-LIVE%20ON%20VERCEL-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🗳️ <a href="https://github.com/DarkFlamerDev/pro-poll-system">pro-poll-system</a></h3>
       <p>Interactive poll system for the web, votes stored in a Turso database.</p>
@@ -89,14 +97,14 @@ class DarkFlamer:
       <a href="https://pro-poll-system.vercel.app"><img src="https://img.shields.io/badge/STATUS-LIVE%20ON%20VERCEL-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
       <a href="https://github.com/DarkFlamerDev/pro-poll-system/forks"><img src="https://img.shields.io/github/forks/DarkFlamerDev/pro-poll-system?style=flat-square&color=58A6FF&label=forks" alt="Forks"/></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/DarkFlamerDev/sip-calculator">SIP Calculator</a></h3>
       <p>Futuristic single-file SIP calculator with annual step-up, live growth chart and lightning effects. <a href="https://darkflamerdev.github.io/sip-calculator/">Try it live</a>.</p>
       <a href="https://github.com/DarkFlamerDev/sip-calculator"><img src="https://img.shields.io/badge/FOCUS-FINANCE%20%7C%20JAVASCRIPT-22D3EE?style=flat-square" alt="Focus"/></a>
       <a href="https://github.com/DarkFlamerDev/sip-calculator/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="MIT License"/></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://darkflamerdev.github.io">Portfolio Website</a></h3>
       <p>My futuristic portfolio — projects, tech stack and live demos in one place.</p>

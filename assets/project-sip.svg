@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-label="SIP Calculator futuristic growth chart with lightning">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07303E"/><stop offset="1" stop-color="#03141C"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#A5F3FC"/><stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" rx="18" fill="url(#bg)"/>
+  <circle cx="720" cy="40" r="120" fill="#22D3EE" opacity="0.14"/>
+  <circle cx="60" cy="280" r="90" fill="#22D3EE" opacity="0.10"/>
+  <g font-family="Georgia, serif">
+    <text x="48" y="96" font-size="44" font-weight="bold" fill="#ECFEFF">SIP Calculator</text>
+    <text x="50" y="136" font-size="21" fill="#A5F3FC">Futuristic SIP · step-up · live growth chart</text>
+  </g>
+  <g font-family="monospace" font-size="19" fill="#ECFEFF">
+    <text x="50" y="196">invest monthly → step up yearly → grow</text>
+    <text x="50" y="232" fill="#8FD8E8">single file · lightning effects · MIT</text>
+  </g>
+  <g transform="translate(640,112)">
+    <path d="M10,104 L44,74 L70,86 L112,30" fill="none" stroke="url(#cyan)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M112,30 L92,32 L108,48 Z" fill="#A5F3FC"/>
+    <path d="M66,0 L40,52 L60,52 L44,104 L92,42 L70,42 Z" fill="#FDE047" stroke="#EAB308" stroke-width="2" stroke-linejoin="round"/>
+    <animateTransform attributeName="transform" type="translate" values="640,112;640,102;640,112" dur="3s" repeatCount="indefinite"/>
+  </g>
+  <rect x="48" y="252" width="180" height="5" rx="2.5" fill="url(#cyan)"/>
+</svg>

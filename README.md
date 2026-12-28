@@ -91,6 +91,7 @@ class DarkFlamer:
     </td>
     <td width="50%" valign="top">
       <h3>🗳️ <a href="https://github.com/DarkFlamerDev/pro-poll-system">pro-poll-system</a></h3>
+      <a href="https://github.com/DarkFlamerDev/pro-poll-system"><img src="./assets/project-poll.svg" width="100%" alt="pro-poll-system preview"/></a>
       <p>Interactive poll system for the web, votes stored in a Turso database.</p>
       <a href="https://github.com/DarkFlamerDev/pro-poll-system"><img src="https://img.shields.io/badge/FOCUS-WEB%20APP-8B5CF6?style=flat-square" alt="Focus"/></a><br/>
       <a href="https://github.com/DarkFlamerDev/pro-poll-system/stargazers"><img src="https://img.shields.io/github/stars/DarkFlamerDev/pro-poll-system?style=flat-square&color=FFB020&label=stars" alt="Stars"/></a>
@@ -101,12 +102,14 @@ class DarkFlamer:
   <tr>
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/DarkFlamerDev/sip-calculator">SIP Calculator</a></h3>
+      <a href="https://github.com/DarkFlamerDev/sip-calculator"><img src="./assets/project-sip.svg" width="100%" alt="SIP Calculator preview"/></a>
       <p>Futuristic single-file SIP calculator with annual step-up, live growth chart and lightning effects. <a href="https://darkflamerdev.github.io/sip-calculator/">Try it live</a>.</p>
       <a href="https://github.com/DarkFlamerDev/sip-calculator"><img src="https://img.shields.io/badge/FOCUS-FINANCE%20%7C%20JAVASCRIPT-22D3EE?style=flat-square" alt="Focus"/></a>
       <a href="https://github.com/DarkFlamerDev/sip-calculator/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="MIT License"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://darkflamerdev.github.io">Portfolio Website</a></h3>
+      <a href="https://darkflamerdev.github.io"><img src="./assets/project-portfolio.svg" width="100%" alt="Portfolio Website preview"/></a>
       <p>My futuristic portfolio — projects, tech stack and live demos in one place.</p>
       <a href="https://darkflamerdev.github.io"><img src="https://img.shields.io/badge/FOCUS-PORTFOLIO-FF6B35?style=flat-square" alt="Focus"/></a>
       <a href="https://darkflamerdev.github.io"><img src="https://img.shields.io/badge/STATUS-LIVE-3DFF88?style=flat-square&logo=githubpages&logoColor=black" alt="Live"/></a>

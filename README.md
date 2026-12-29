@@ -204,7 +204,7 @@ class DarkFlamer:
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#349](https://github.com/antigem/antigem/issues/349) in [antigem/antigem](https://github.com/antigem/antigem)
+1. 🚀 Published release [Latest Signed APKs — Glow Calculator v1.1, CHRONOS 2129 v2.0 & NOVA PLAY v2.2](https://github.com/DarkFlamerDev/nova-android-apps/releases/tag/v2.2-latest) in [DarkFlamerDev/nova-android-apps](https://github.com/DarkFlamerDev/nova-android-apps)
 2. ℹ️ Labeled issue [#349](https://github.com/antigem/antigem/issues/349) in [antigem/antigem](https://github.com/antigem/antigem)
 3. 💪 Opened PR [#1](https://github.com/DarkFlamerDev/pro-poll-system/pull/1) in [DarkFlamerDev/pro-poll-system](https://github.com/DarkFlamerDev/pro-poll-system)
 4. 🎉 Merged PR [#1](https://github.com/DarkFlamerDev/pro-poll-system/pull/1) in [DarkFlamerDev/pro-poll-system](https://github.com/DarkFlamerDev/pro-poll-system)

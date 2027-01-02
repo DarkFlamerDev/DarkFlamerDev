@@ -1,32 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-label="pro-poll-system interactive polls on the web">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2A1650"/><stop offset="1" stop-color="#120826"/>
-    </linearGradient>
-    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8B5CF6"/><stop offset="0.5" stop-color="#C4B5FD"/><stop offset="1" stop-color="#8B5CF6"/>
-    </linearGradient>
-  </defs>
-  <rect width="800" height="300" rx="18" fill="url(#bg)"/>
-  <circle cx="720" cy="270" r="130" fill="#8B5CF6" opacity="0.14"/>
-  <circle cx="40" cy="20" r="90" fill="#8B5CF6" opacity="0.10"/>
-  <g font-family="Georgia, serif">
-    <text x="48" y="96" font-size="44" font-weight="bold" fill="#F3EFFF">pro-poll-system</text>
-    <text x="50" y="136" font-size="21" fill="#C4B5FD">Interactive polls for the web · live on Vercel</text>
-  </g>
-  <g font-family="monospace" font-size="19" fill="#F3EFFF">
-    <text x="50" y="196">create poll → vote → live results</text>
-    <text x="50" y="232" fill="#B7A6E8">votes stored in a Turso database</text>
-  </g>
-  <g transform="translate(648,118)">
-    <rect width="110" height="110" rx="12" fill="#1E0F3D" stroke="url(#violet)" stroke-width="4"/>
-    <g fill="#8B5CF6">
-      <rect x="18" y="62" width="16" height="32" rx="3"/>
-      <rect x="47" y="34" width="16" height="60" rx="3" fill="#C4B5FD"/>
-      <rect x="76" y="48" width="16" height="46" rx="3"/>
-    </g>
-    <path d="M14,58 L55,26 L96,42" fill="none" stroke="#FFB020" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <animateTransform attributeName="transform" type="translate" values="648,118;648,108;648,118" dur="3s" repeatCount="indefinite"/>
-  </g>
-  <rect x="48" y="252" width="180" height="5" rx="2.5" fill="url(#violet)"/>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A1650"/><stop offset="1" stop-color="#120826"/></linearGradient>
+<linearGradient id="violet" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset="0.5" stop-color="#C4B5FD"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C4B5FD" stop-opacity="0"/><stop offset="0.5" stop-color="#C4B5FD" stop-opacity="0.15"/><stop offset="1" stop-color="#C4B5FD" stop-opacity="0"/></linearGradient>
+<clipPath id="clip"><rect width="800" height="300" rx="18"/></clipPath>
+</defs>
+<rect width="800" height="300" rx="18" fill="url(#bg)"/>
+<g clip-path="url(#clip)">
+<circle cx="720" cy="270" r="130" fill="#8B5CF6" opacity="0.14"/>
+<circle cx="40" cy="20" r="90" fill="#8B5CF6" opacity="0.10"/>
+<rect x="-320" y="0" width="300" height="300" fill="url(#shimmer)" transform="skewX(-18)"><animateTransform attributeName="transform" type="translate" values="0 0;1250 0" dur="5.5s" repeatCount="indefinite" additive="sum"/></rect>
+</g>
+<g font-family="Georgia, serif">
+<text x="48" y="96" font-size="44" font-weight="bold" fill="#F3EFFF">pro-poll-system</text>
+<text x="50" y="136" font-size="21" fill="#C4B5FD">Interactive polls for the web · live on Vercel</text>
+</g>
+<g font-family="monospace" font-size="19" fill="#F3EFFF">
+<text x="50" y="196">create poll → vote → live results</text>
+<text x="50" y="232" fill="#B7A6E8">votes stored in a Turso database</text>
+</g>
+<g transform="translate(648 118)">
+<g>
+<animateTransform attributeName="transform" type="translate" values="32 -86;32 -18;32 -18;32 -86" keyTimes="0;0.35;0.75;1" dur="3.2s" repeatCount="indefinite"/>
+<rect width="46" height="58" rx="5" fill="#F3EFFF"/>
+<path d="M12 30 L20 39 L35 20" fill="none" stroke="#8B5CF6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect width="110" height="110" rx="12" fill="#1E0F3D" stroke="url(#violet)" stroke-width="4"/>
+<rect x="30" y="-5" width="50" height="9" rx="4" fill="#FFB020"/>
+<g fill="#8B5CF6">
+<rect x="18" y="62" width="16" height="32" rx="3"><animate attributeName="height" values="32;58;32" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="62;36;62" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="47" y="34" width="16" height="60" rx="3" fill="#C4B5FD"><animate attributeName="height" values="60;30;60" dur="2.4s" begin="-0.8s" repeatCount="indefinite"/><animate attributeName="y" values="34;64;34" dur="2.4s" begin="-0.8s" repeatCount="indefinite"/></rect>
+<rect x="76" y="48" width="16" height="46" rx="3"><animate attributeName="height" values="46;72;46" dur="2.4s" begin="-1.6s" repeatCount="indefinite"/><animate attributeName="y" values="48;22;48" dur="2.4s" begin="-1.6s" repeatCount="indefinite"/></rect>
+</g>
+<path d="M14 58 L55 26 L96 42" fill="none" stroke="#FFB020" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="110" stroke-dashoffset="110"><animate attributeName="stroke-dashoffset" values="110;0;0;110" keyTimes="0;0.45;0.8;1" dur="3.2s" repeatCount="indefinite"/></path>
+<circle r="6" fill="#FFB020"><animateMotion dur="3.2s" repeatCount="indefinite" path="M14 58 L55 26 L96 42"/></circle>
+</g>
+<rect x="48" y="252" width="180" height="5" rx="2.5" fill="url(#violet)"><animate attributeName="width" values="180;280;180" dur="3.6s" repeatCount="indefinite"/></rect>
 </svg>
